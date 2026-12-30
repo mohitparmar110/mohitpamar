@@ -8,6 +8,7 @@
 - [Website Audit Tool](https://www.mohitparmar.co.in/audit-tool): Paid automated audit covering CRO, SEO, GEO (AI-search visibility), AEO (answer engines), and branding consistency.
 
 ## Insights
+- [Why a High ROAS Can Still Lose Money: An Ecommerce Profit Guide](https://www.mohitparmar.co.in/blog/roas-vs-profit-ecommerce.html): Calculate contribution margin and break even ROAS using order costs instead of headline advertising metrics.
 - [Growth, CRO & Creative Guides](https://www.mohitparmar.co.in/blog/): Practical articles on conversion rate optimisation, creative systems, landing pages, ecommerce growth and AI workflows.
 - [Ecommerce Ad Creative Testing Framework](https://www.mohitparmar.co.in/blog/ecommerce-ad-creative-testing-framework.html): A practical framework for testing customer angles, hooks, proof, offers and ad formats while keeping landing-page message match and downstream conversion in view.
 - [Landing Page CRO Audit Checklist](https://www.mohitparmar.co.in/blog/landing-page-cro-audit-checklist.html): A practical audit order for landing-page intent, first-screen clarity, offer, proof, CTA friction, mobile UX and measurement before redesigning.
