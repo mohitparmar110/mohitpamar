@@ -71,6 +71,7 @@ export default{
         const response=await handleWorks(request,env);ctx.waitUntil(cache.put(cacheKey,response.clone()));return response;
       }catch(error){console.error("portfolio works listing failed",error);return json({error:"Portfolio media listing failed",works:[]},{status:500})}
     }
+    if(url.pathname==="/api/pricing-market"&&request.method==="GET"){const country=String(request.cf?.country||"").toUpperCase();const markets={IN:"INR",US:"USD",GB:"GBP",AE:"AED",SA:"SAR",SG:"SGD",HK:"HKD",CN:"CNY",AU:"AUD",CA:"CAD",CH:"CHF"};const euro=new Set(["AT","BE","BG","HR","CY","EE","FI","FR","DE","GR","IE","IT","LV","LT","LU","MT","NL","PT","SK","SI","ES"]);return json({currency:markets[country]||(euro.has(country)?"EUR":null)},{headers:{"Cache-Control":"no-store"}});}
     if(url.pathname==="/api/audit"&&request.method==="POST")return handleAudit(request,env);
     if(url.pathname==="/api/create-order"&&request.method==="POST")return handleCreateOrder(request,env);
     if(url.pathname==="/api/verify-razorpay"&&request.method==="POST")return handleVerifyRazorpay(request,env);
